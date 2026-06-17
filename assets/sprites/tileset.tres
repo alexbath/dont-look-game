@@ -1,0 +1,89 @@
+[gd_resource type="TileSet" load_steps=13 format=3]
+
+[ext_resource type="Texture2D" path="res://assets/sprites/tile_floor.png" id="1"]
+[ext_resource type="Texture2D" path="res://assets/sprites/tile_wall.png" id="2"]
+[ext_resource type="Texture2D" path="res://assets/sprites/tile_plate.png" id="3"]
+[ext_resource type="Texture2D" path="res://assets/sprites/tile_door_closed.png" id="4"]
+[ext_resource type="Texture2D" path="res://assets/sprites/tile_door_open.png" id="5"]
+[ext_resource type="Texture2D" path="res://assets/sprites/tile_window.png" id="6"]
+[ext_resource type="Texture2D" path="res://assets/sprites/tile_mirror.png" id="7"]
+[ext_resource type="Texture2D" path="res://assets/sprites/tile_puddle.png" id="8"]
+[ext_resource type="Texture2D" path="res://assets/sprites/tile_dark.png" id="9"]
+[ext_resource type="Texture2D" path="res://assets/sprites/tile_exit.png" id="10"]
+[ext_resource type="Texture2D" path="res://assets/sprites/tile_curtain.png" id="11"]
+[ext_resource type="Texture2D" path="res://assets/sprites/tile_camera.png" id="12"]
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_floor"]
+texture = ExtResource("1")
+texture_region_size = Vector2i(16, 16)
+0:0/0 = 0
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_wall"]
+texture = ExtResource("2")
+texture_region_size = Vector2i(16, 16)
+0:0/0 = 0
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_plate"]
+texture = ExtResource("3")
+texture_region_size = Vector2i(16, 16)
+0:0/0 = 0
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_door_closed"]
+texture = ExtResource("4")
+texture_region_size = Vector2i(16, 16)
+0:0/0 = 0
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_door_open"]
+texture = ExtResource("5")
+texture_region_size = Vector2i(16, 16)
+0:0/0 = 0
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_window"]
+texture = ExtResource("6")
+texture_region_size = Vector2i(16, 16)
+0:0/0 = 0
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_mirror"]
+texture = ExtResource("7")
+texture_region_size = Vector2i(16, 16)
+0:0/0 = 0
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_puddle"]
+texture = ExtResource("8")
+texture_region_size = Vector2i(16, 16)
+0:0/0 = 0
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_dark"]
+texture = ExtResource("9")
+texture_region_size = Vector2i(16, 16)
+0:0/0 = 0
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_exit"]
+texture = ExtResource("10")
+texture_region_size = Vector2i(16, 16)
+0:0/0 = 0
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_curtain"]
+texture = ExtResource("11")
+texture_region_size = Vector2i(16, 16)
+0:0/0 = 0
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_camera"]
+texture = ExtResource("12")
+texture_region_size = Vector2i(16, 16)
+0:0/0 = 0
+
+[resource]
+tile_size = Vector2i(16, 16)
+sources/0 = SubResource("TileSetAtlasSource_floor")
+sources/1 = SubResource("TileSetAtlasSource_wall")
+sources/2 = SubResource("TileSetAtlasSource_plate")
+sources/3 = SubResource("TileSetAtlasSource_door_closed")
+sources/4 = SubResource("TileSetAtlasSource_door_open")
+sources/5 = SubResource("TileSetAtlasSource_window")
+sources/6 = SubResource("TileSetAtlasSource_mirror")
+sources/7 = SubResource("TileSetAtlasSource_puddle")
+sources/8 = SubResource("TileSetAtlasSource_dark")
+sources/9 = SubResource("TileSetAtlasSource_exit")
+sources/10 = SubResource("TileSetAtlasSource_curtain")
+sources/11 = SubResource("TileSetAtlasSource_camera")

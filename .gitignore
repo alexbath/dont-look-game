@@ -1,0 +1,14 @@
+# Godot 4+ specific ignores
+.godot/
+
+# Export artifacts
+export/
+*.apk
+*.aab
+*.zip
+
+# OS / editor noise
+.DS_Store
+Thumbs.db
+*.swp
+*~

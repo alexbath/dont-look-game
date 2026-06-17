@@ -1,0 +1,6 @@
+[gd_scene format=3 uid="uid://caudiotest001"]
+
+[ext_resource type="Script" path="res://tools/AudioTest.gd" id="1"]
+
+[node name="AudioTest" type="Node"]
+script = ExtResource("1")

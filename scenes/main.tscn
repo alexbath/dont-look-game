@@ -1,0 +1,7 @@
+[gd_scene load_steps=2 format=3 uid="uid://cmain001"]
+
+[ext_resource type="PackedScene" uid="uid://clevelselect001" path="res://scenes/ui/LevelSelect.tscn" id="1_level_select"]
+
+[node name="Main" type="Node"]
+
+[node name="LevelSelect" parent="." instance=ExtResource("1_level_select")]
