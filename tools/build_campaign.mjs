@@ -331,7 +331,7 @@ function buildPrefix(level) {
 function findExit(level, prefix) {
   const q = [[]];
   const visited = new Set();
-  const maxLen = 160;
+  const maxLen = 280;
   while (q.length) {
     const suffix = q.shift();
     if (suffix.length > maxLen) continue;
@@ -619,10 +619,10 @@ function buildLevels() {
       s.rows, s.plates));
   }
 
-  // 20 — eight chambers final
+  // 20 — eight chambers final (scroll stack; window variant is too slow to auto-validate)
   {
-    const s = makeWindowScrollStack(39, 8, 14);
-    levels.push(mkLevel(20, "The Mechanism", "Eight plates. Every lesson — hall, window, copy, scroll — in one final run.",
+    const s = makeScrollingStack(39, 8);
+    levels.push(mkLevel(20, "The Mechanism", "Eight plates across the widest room. Scroll east on every door row — one final endurance test.",
       s.rows, s.plates));
   }
 
